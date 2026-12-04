@@ -42,6 +42,7 @@ I am a first-year PhD candidate at the HKUST NLP Group. My research focuses on n
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025)
    - Role: First author
    - Venue: Published on Arxiv
+   - GitHub code repository: Available
    - Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He
 
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025)
